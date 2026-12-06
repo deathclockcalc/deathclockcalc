@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**deathclockcalc/deathclockcalc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Death Clock Calculators
 
-Here are some ideas to get you started:
+Welcome to Death Clock Calculators!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Death Clock Calculators is a free online platform designed to help people explore life expectancy estimates using statistical data and actuarial models.
+
+## About the Project
+
+The website provides easy-to-use calculators that turn official life tables and published research into understandable life expectancy estimates.
+
+## Key Features
+
+- Free online life expectancy calculators
+- Life tables covering 60+ countries
+- Live countdown and survival curve
+- Lifestyle-based statistical estimates
+- Privacy-focused browser calculations
+- No registration required
+
+## Our Approach
+
+We believe statistical information should be transparent, understandable, and accessible. Our tools are designed for educational and entertainment purposes, not as medical predictions.
+
+## Explore the Website
+
+Visit Death Clock Calculators:
+
+https://deathclockcalculators.com/
+
+## Contact
+
+Email: contact@deathclockcalculators.com
